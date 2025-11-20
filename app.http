@@ -1,0 +1,52 @@
+###
+get http://localhost:3000/todos/?status=TO%20DO
+
+###
+
+
+get http://localhost:3000/todos/?priority=HIGH
+
+
+###
+get http://localhost:3000/todos/?priority=HIGH&status=IN%20PROGRESS  
+
+###
+
+get http://localhost:3000/todos/?search_q=HTML
+
+###
+get http://localhost:3000/todos/4/
+
+
+### 
+post http://localhost:3000/todos/ 
+Content-Type: application/json 
+
+{
+  "id": 10,
+  "todo": "Play VolleyBall",
+  "priority": "HIGH",
+  "status": "IN PROGRESS"
+}
+
+###
+put http://localhost:3000/todos/4/ 
+Content-Type: application/json 
+
+{ "status": "DONE" }
+###
+
+put http://localhost:3000/todos/4/ 
+Content-Type: application/json 
+
+{ "priority": "HIGH" }
+###
+
+put http://localhost:3000/todos/4/ 
+Content-Type: application/json 
+
+{ "todo": "Some task" }
+
+
+### 
+delete http://localhost:3000/todos/3/
